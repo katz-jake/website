@@ -1,0 +1,10 @@
+.vercel
+.DS_Store
+Thumbs.db
+node_modules
+.next
+out
+.pnpm-store/
+.env*
+!.env.example
+static-draft/
