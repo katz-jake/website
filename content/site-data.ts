@@ -6,6 +6,7 @@ export type Book = {
 export type MediaItem = {
   title: string;
   creator: string;
+  previewYoutubeId?: string;
   spotifyUrl?: string;
   appleUrl?: string;
   otherUrl?: string;
@@ -25,9 +26,30 @@ export const books: Book[] = [
   { title: "The Orphan Master’s Son", author: "Adam Johnson" },
 ];
 
-// Add Jake's own selections here. Each media item links out to a listening service;
-// audio is never embedded or started automatically.
-export const music: MediaItem[] = [];
+// Temporary sample songs for trying the click-to-play preview. Replace with Jake's picks.
+export const music: MediaItem[] = [
+  {
+    title: "Here Comes the Sun",
+    creator: "The Beatles",
+    previewYoutubeId: "KQetemT1sWc",
+    spotifyUrl: "https://open.spotify.com/track/6dGnYIeXmHdcikdzNNDMm2",
+    appleUrl: "https://music.apple.com/us/search?term=Here%20Comes%20the%20Sun%20The%20Beatles",
+  },
+  {
+    title: "Dreams",
+    creator: "Fleetwood Mac",
+    previewYoutubeId: "Qfwzx97zvyc",
+    spotifyUrl: "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz",
+    appleUrl: "https://music.apple.com/us/search?term=Dreams%20Fleetwood%20Mac",
+  },
+  {
+    title: "Fast Car",
+    creator: "Tracy Chapman",
+    previewYoutubeId: "IJ8i49EqgYI",
+    spotifyUrl: "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",
+    appleUrl: "https://music.apple.com/us/search?term=Fast%20Car%20Tracy%20Chapman",
+  },
+];
 export const podcasts: MediaItem[] = [];
 
 export const principles = [
