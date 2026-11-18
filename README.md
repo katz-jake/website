@@ -26,6 +26,10 @@ Install [Node.js 20.9 or later](https://nodejs.org/), then open this folder in V
 
 The Next.js App Router uses the `app/` folder for page routes. Create another folder such as `app/writing/` with a `page.tsx` file to add a new page.
 
+## Deployment
+
+The production site builds from the `master` branch. Pushes to `master` trigger an updated Vercel deployment.
+
 ## Upload this folder to GitHub
 
 GitHub Desktop is the easiest path for this existing local Git folder:
