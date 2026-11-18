@@ -5,14 +5,14 @@ This project is a customizable Next.js site. The code and content live in GitHub
 ## Pages
 
 - `/` — existing homepage content and ideas
-- `/books` — books from the current site, with live search and sorting
-- `/music` — music collection template
+- `/books` — a responsive cover gallery of Jake’s book list
+- `/music` — a cover gallery with click-to-play previews and listening links
 - `/podcasts` — podcast collection template, with no autoplay
 - `/people` — people collection landing page
 - `/interests` — intentionally left open for Jake to organize
 - `/contact` — email link
 
-The homepage text and structure live in `app/page.tsx`; book, music, podcast, and principle data live in `content/site-data.ts`. Shared layout, navigation, and theme control live in `components/`. Global type and color settings are CSS variables near the top of `app/globals.css`.
+The homepage text and structure live in `app/page.tsx`; book, music, podcast, and principle data live in `content/site-data.ts`. Add a book’s `coverUrl` or a song’s `artworkUrl`, `previewUrl`, and service links there. Music previews begin only when a visitor presses the play control. Shared layout and navigation live in `components/`. Global type and color settings are CSS variables near the top of `app/globals.css`.
 
 ## Run it on your computer
 
@@ -52,7 +52,7 @@ First deploy to the Vercel preview URL and review it. Connecting `jakekatz.com` 
 
 ## Content and Supabase
 
-You chose to edit content in code on GitHub. Books, music, podcasts, and principles are data-driven in `content/site-data.ts`. Edit the data, commit, and push; Vercel will rebuild the site automatically. Music and podcast items use links that visitors click themselves; there are no embedded players or autoplay.
+You chose to edit content in code on GitHub. Books, music, podcasts, and principles are data-driven in `content/site-data.ts`. Edit the data, commit, and push; Vercel will rebuild the site automatically. Music previews are started by the visitor. Podcasts do not play automatically.
 
 Supabase is not connected yet because you chose to store and edit content in GitHub. Add Supabase later if you want data to change without a code update, private editing, accounts, or other database features. Never commit Supabase secret keys to GitHub.
 
