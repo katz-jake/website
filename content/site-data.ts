@@ -2,12 +2,12 @@ export type Book = {
   title: string;
   author: string;
   coverUrl?: string;
+  buyUrl?: string;
 };
 
 export type MediaItem = {
   title: string;
   creator: string;
-  previewYoutubeId?: string;
   previewUrl?: string;
   artworkUrl?: string;
   spotifyUrl?: string;
@@ -16,17 +16,17 @@ export type MediaItem = {
 };
 
 export const books: Book[] = [
-  { title: "Factfulness", author: "Hans Rosling", coverUrl: "https://books.google.com/books/content?id=2vm-wQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "Moral Tribes", author: "Joshua Greene", coverUrl: "https://books.google.com/books/content?id=xIeAAgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "Sapiens", author: "Yuval Noah Harari", coverUrl: "https://books.google.com/books/content?id=yDHZzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "Guns, Germs, and Steel", author: "Jared Diamond", coverUrl: "https://books.google.com/books/content?id=1lBu_bqSsSMC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "The Family", author: "David Laskin", coverUrl: "https://books.google.com/books/content?id=mpdPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "Money Kings", author: "Daniel Schulman", coverUrl: "https://books.google.com/books/content?id=mI0VEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "The Power Broker", author: "Robert Caro", coverUrl: "https://books.google.com/books/content?id=gShR8MLd9kYC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "A More Beautiful Question", author: "Warren Berger", coverUrl: "https://books.google.com/books/content?id=ke3VAQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "Genius: The Life and Science of Richard Feynman", author: "James Gleick", coverUrl: "https://books.google.com/books/content?id=IWQ_y90P2uIC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "North Woods", author: "Daniel Mason", coverUrl: "https://books.google.com/books/content?id=qQqvEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
-  { title: "The Orphan Master’s Son", author: "Adam Johnson", coverUrl: "https://books.google.com/books/content?id=36lIc9XOB8UC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "Factfulness", author: "Hans Rosling", buyUrl: "https://www.barnesandnoble.com/w/factfulness-hans-rosling/1127546328", coverUrl: "https://books.google.com/books/content?id=2vm-wQEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "Moral Tribes", author: "Joshua Greene", buyUrl: "https://www.barnesandnoble.com/w/moral-tribes-joshua-greene/1114980160", coverUrl: "https://books.google.com/books/content?id=xIeAAgAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "Sapiens", author: "Yuval Noah Harari", buyUrl: "https://www.barnesandnoble.com/w/sapiens-yuval-noah-harari/1118611502", coverUrl: "https://books.google.com/books/content?id=yDHZzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "Guns, Germs, and Steel", author: "Jared Diamond", buyUrl: "https://www.barnesandnoble.com/w/guns-germs-and-steel-jared-diamond/1100290895", coverUrl: "https://books.google.com/books/content?id=1lBu_bqSsSMC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "The Family", author: "David Laskin", buyUrl: "https://www.barnesandnoble.com/w/the-family-david-laskin/1114924470?ean=9780143125891", coverUrl: "https://books.google.com/books/content?id=mpdPEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "Money Kings", author: "Daniel Schulman", buyUrl: "https://www.barnesandnoble.com/w/the-money-kings-daniel-schulman/1143072866", coverUrl: "https://books.google.com/books/content?id=mI0VEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "The Power Broker", author: "Robert Caro", buyUrl: "https://www.barnesandnoble.com/w/the-power-broker-robert-a-caro/1003245390?ean=9780394720241", coverUrl: "https://books.google.com/books/content?id=gShR8MLd9kYC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "A More Beautiful Question", author: "Warren Berger", buyUrl: "https://www.barnesandnoble.com/w/a-more-beautiful-question-warren-berger/1115864937", coverUrl: "https://books.google.com/books/content?id=ke3VAQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "Genius: The Life and Science of Richard Feynman", author: "James Gleick", buyUrl: "https://www.barnesandnoble.com/w/genius-james-gleick/1111352949", coverUrl: "https://books.google.com/books/content?id=IWQ_y90P2uIC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "North Woods", author: "Daniel Mason", buyUrl: "https://www.barnesandnoble.com/w/north-woods-daniel-mason/1142833884", coverUrl: "https://books.google.com/books/content?id=qQqvEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
+  { title: "The Orphan Master’s Son", author: "Adam Johnson", buyUrl: "https://www.barnesandnoble.com/w/the-orphan-masters-son-adam-johnson/1100054498", coverUrl: "https://books.google.com/books/content?id=36lIc9XOB8UC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
 ];
 
 // Temporary sample songs for trying the click-to-play preview. Replace with Jake's picks.
@@ -34,7 +34,6 @@ export const music: MediaItem[] = [
   {
     title: "Here Comes the Sun",
     creator: "The Beatles",
-    previewYoutubeId: "KQetemT1sWc",
     previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/7d/83/cd7d834f-34bf-7be0-1647-0fb0920d25a7/mzaf_5281747653026802926.plus.aac.p.m4a",
     artworkUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/db/61/dfdb615d-47f8-06e9-9533-b96daccc029f/18UMGIM31076.rgb.jpg/600x600bb.jpg",
     spotifyUrl: "https://open.spotify.com/track/6dGnYIeXmHdcikdzNNDMm2",
@@ -43,7 +42,6 @@ export const music: MediaItem[] = [
   {
     title: "Dreams",
     creator: "Fleetwood Mac",
-    previewYoutubeId: "Qfwzx97zvyc",
     previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/5a/4b/b65a4b6f-54dd-ee99-0b36-98e27d5b5dd8/mzaf_13813391014293209258.plus.aac.p.m4a",
     artworkUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/48/f4/d248f4ae-a7e4-a48e-1588-6617de3e8d76/mzi.izeorbmm.jpg/600x600bb.jpg",
     spotifyUrl: "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz",
@@ -52,7 +50,6 @@ export const music: MediaItem[] = [
   {
     title: "Fast Car",
     creator: "Tracy Chapman",
-    previewYoutubeId: "IJ8i49EqgYI",
     previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/52/41/6f5241a2-3e98-3c1f-3cda-11f34da680aa/mzaf_3951335061988287211.plus.aac.p.m4a",
     artworkUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/c4/31/b8c431e9-a67d-3917-72e5-be9f5a1ebc46/075596077460.jpg/600x600bb.jpg",
     spotifyUrl: "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",

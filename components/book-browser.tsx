@@ -8,7 +8,7 @@ export function BookBrowser({ items }: { items: Book[] }) {
           <figure className="book-card">
             {book.coverUrl ? (
               <a
-                href={`https://www.barnesandnoble.com/s/${encodeURIComponent(`${book.title} ${book.author}`)}`}
+                href={book.buyUrl ?? `https://www.barnesandnoble.com/search?q=${encodeURIComponent(`${book.title} ${book.author}`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Find ${book.title} by ${book.author} at Barnes & Noble`}
