@@ -65,30 +65,34 @@ export function MediaList({ items, kind }: { items: MediaItem[]; kind: "songs" |
 
         return (
           <li className="media-card" key={key}>
-            <div className="media-artwork-wrap">
-              {item.previewUrl ? (
-                <button
-                  className={`media-artwork-control${isPlaying ? " is-playing" : ""}`}
-                  type="button"
-                  aria-label={`${isPlaying ? "Pause" : "Play a preview of"} ${item.title} by ${item.creator}`}
-                  aria-pressed={isPlaying}
-                  onClick={() => void togglePreview(item, key)}
-                >
-                  <img className="media-artwork" src={item.artworkUrl} alt="" loading="lazy" />
-                  <span className="artwork-play" aria-hidden="true"><span>{isPlaying ? "Ⅱ" : "▶"}</span></span>
-                </button>
-              ) : (
-                <img className="media-artwork" src={item.artworkUrl} alt={`${item.title} by ${item.creator}`} loading="lazy" />
-              )}
-            </div>
-            <div className="media-title">{item.title}</div>
-            <div className="media-credit">{item.creator}</div>
-            <div className="media-links">
-              {item.spotifyUrl && <a href={item.spotifyUrl} target="_blank" rel="noreferrer">Spotify</a>}
-              {item.spotifyUrl && item.appleUrl && <span aria-hidden="true"> · </span>}
-              {item.appleUrl && <a href={item.appleUrl} target="_blank" rel="noreferrer">Apple Music</a>}
-              {item.otherUrl && <a href={item.otherUrl} target="_blank" rel="noreferrer">Listen ↗</a>}
-            </div>
+            <figure className="media-card-figure">
+              <div className="media-artwork-wrap">
+                {item.previewUrl ? (
+                  <button
+                    className={`media-artwork-control${isPlaying ? " is-playing" : ""}`}
+                    type="button"
+                    aria-label={`${isPlaying ? "Pause" : "Play a preview of"} ${item.title} by ${item.creator}`}
+                    aria-pressed={isPlaying}
+                    onClick={() => void togglePreview(item, key)}
+                  >
+                    <img className="media-artwork" src={item.artworkUrl} alt="" loading="lazy" decoding="async" sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 25vw, 16vw" />
+                    <span className="artwork-play" aria-hidden="true"><span>{isPlaying ? "Ⅱ" : "▶"}</span></span>
+                  </button>
+                ) : (
+                  <img className="media-artwork" src={item.artworkUrl} alt={`${item.title} by ${item.creator}`} loading="lazy" decoding="async" sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 25vw, 16vw" />
+                )}
+              </div>
+              <figcaption className="media-caption">
+                <div className="media-title">{item.title}</div>
+                <div className="media-credit">{item.creator}</div>
+                <div className="media-links">
+                  {item.spotifyUrl && <a href={item.spotifyUrl} target="_blank" rel="noreferrer">Spotify</a>}
+                  {item.spotifyUrl && item.appleUrl && <span aria-hidden="true"> · </span>}
+                  {item.appleUrl && <a href={item.appleUrl} target="_blank" rel="noreferrer">Apple Music</a>}
+                  {item.otherUrl && <a href={item.otherUrl} target="_blank" rel="noreferrer">Listen ↗</a>}
+                </div>
+              </figcaption>
+            </figure>
           </li>
         );
       })}
