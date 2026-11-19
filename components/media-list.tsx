@@ -4,41 +4,48 @@ import { useEffect, useRef, useState } from "react";
 import type { MediaItem } from "@/content/site-data";
 
 export function MediaList({ items, kind }: { items: MediaItem[]; kind: "songs" | "shows or episodes" }) {
-  const [playingKey, setPlayingKey] = useState<string | null>(null);
+  const [playingAudioKey, setPlayingAudioKey] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playingKeyRef = useRef<string | null>(null);
 
   useEffect(() => () => audioRef.current?.pause(), []);
 
-  async function togglePreview(item: MediaItem, key: string) {
-    if (!item.previewUrl) return;
-
-    if (playingKeyRef.current === key && audioRef.current) {
+  function stopAudio() {
+    if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
       audioRef.current = null;
-      playingKeyRef.current = null;
-      setPlayingKey(null);
+    }
+    playingKeyRef.current = null;
+    setPlayingAudioKey(null);
+  }
+
+  async function togglePreview(item: MediaItem, key: string) {
+    const previewUrl = item.previewUrl;
+    if (!previewUrl) return;
+
+    if (playingKeyRef.current === key && audioRef.current) {
+      stopAudio();
       return;
     }
 
     audioRef.current?.pause();
-    const audio = new Audio(item.previewUrl);
+    const audio = new Audio(previewUrl);
     audioRef.current = audio;
     playingKeyRef.current = key;
-    setPlayingKey(key);
+    setPlayingAudioKey(key);
     audio.addEventListener("ended", () => {
       if (audioRef.current === audio) {
         audioRef.current = null;
         playingKeyRef.current = null;
-        setPlayingKey(null);
+        setPlayingAudioKey(null);
       }
     }, { once: true });
     audio.addEventListener("error", () => {
       if (audioRef.current === audio) {
         audioRef.current = null;
         playingKeyRef.current = null;
-        setPlayingKey(null);
+        setPlayingAudioKey(null);
       }
     }, { once: true });
 
@@ -48,7 +55,7 @@ export function MediaList({ items, kind }: { items: MediaItem[]; kind: "songs" |
       if (audioRef.current === audio) {
         audioRef.current = null;
         playingKeyRef.current = null;
-        setPlayingKey(null);
+        setPlayingAudioKey(null);
       }
     }
   }
@@ -61,7 +68,7 @@ export function MediaList({ items, kind }: { items: MediaItem[]; kind: "songs" |
     <ul className={`media-grid ${kind === "songs" ? "song-grid" : "podcast-grid"}`}>
       {items.map((item) => {
         const key = `${item.title}-${item.creator}`;
-        const isPlaying = playingKey === key;
+        const isPlayingAudio = playingAudioKey === key;
 
         return (
           <li className="media-card" key={key}>
@@ -69,17 +76,23 @@ export function MediaList({ items, kind }: { items: MediaItem[]; kind: "songs" |
               <div className="media-artwork-wrap">
                 {item.previewUrl ? (
                   <button
-                    className={`media-artwork-control${isPlaying ? " is-playing" : ""}`}
+                    className={`media-artwork-control${isPlayingAudio ? " is-playing" : ""}`}
                     type="button"
-                    aria-label={`${isPlaying ? "Pause" : "Play a preview of"} ${item.title} by ${item.creator}`}
-                    aria-pressed={isPlaying}
+                    aria-label={`${isPlayingAudio ? "Pause" : "Play audio preview of"} ${item.title} by ${item.creator}`}
+                    aria-pressed={isPlayingAudio}
                     onClick={() => void togglePreview(item, key)}
                   >
-                    <img className="media-artwork" src={item.artworkUrl} alt="" loading="lazy" decoding="async" sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 25vw, 16vw" />
-                    <span className="artwork-play" aria-hidden="true"><span>{isPlaying ? "Ⅱ" : "▶"}</span></span>
+                    {item.artworkUrl ? (
+                      <img className="media-artwork" src={item.artworkUrl} alt="" loading="lazy" decoding="async" sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 25vw, 16vw" />
+                    ) : (
+                      <span className="media-artwork-placeholder" aria-hidden="true" />
+                    )}
+                    <span className="artwork-play" aria-hidden="true"><span>{isPlayingAudio ? "Ⅱ" : "▶"}</span></span>
                   </button>
-                ) : (
+                ) : item.artworkUrl ? (
                   <img className="media-artwork" src={item.artworkUrl} alt={`${item.title} by ${item.creator}`} loading="lazy" decoding="async" sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 25vw, 16vw" />
+                ) : (
+                  <div className="media-artwork-placeholder" role="img" aria-label={`Artwork unavailable for ${item.title} by ${item.creator}`} />
                 )}
               </div>
               <figcaption className="media-caption">

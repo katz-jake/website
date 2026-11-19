@@ -1,12 +1,13 @@
 export type Book = {
   title: string;
   author: string;
-  coverUrl: string;
+  coverUrl?: string;
 };
 
 export type MediaItem = {
   title: string;
   creator: string;
+  previewYoutubeId?: string;
   previewUrl?: string;
   artworkUrl?: string;
   spotifyUrl?: string;
@@ -33,6 +34,7 @@ export const music: MediaItem[] = [
   {
     title: "Here Comes the Sun",
     creator: "The Beatles",
+    previewYoutubeId: "KQetemT1sWc",
     previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/7d/83/cd7d834f-34bf-7be0-1647-0fb0920d25a7/mzaf_5281747653026802926.plus.aac.p.m4a",
     artworkUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/db/61/dfdb615d-47f8-06e9-9533-b96daccc029f/18UMGIM31076.rgb.jpg/600x600bb.jpg",
     spotifyUrl: "https://open.spotify.com/track/6dGnYIeXmHdcikdzNNDMm2",
@@ -41,6 +43,7 @@ export const music: MediaItem[] = [
   {
     title: "Dreams",
     creator: "Fleetwood Mac",
+    previewYoutubeId: "Qfwzx97zvyc",
     previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/5a/4b/b65a4b6f-54dd-ee99-0b36-98e27d5b5dd8/mzaf_13813391014293209258.plus.aac.p.m4a",
     artworkUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/48/f4/d248f4ae-a7e4-a48e-1588-6617de3e8d76/mzi.izeorbmm.jpg/600x600bb.jpg",
     spotifyUrl: "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz",
@@ -49,6 +52,7 @@ export const music: MediaItem[] = [
   {
     title: "Fast Car",
     creator: "Tracy Chapman",
+    previewYoutubeId: "IJ8i49EqgYI",
     previewUrl: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/52/41/6f5241a2-3e98-3c1f-3cda-11f34da680aa/mzaf_3951335061988287211.plus.aac.p.m4a",
     artworkUrl: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/c4/31/b8c431e9-a67d-3917-72e5-be9f5a1ebc46/075596077460.jpg/600x600bb.jpg",
     spotifyUrl: "https://open.spotify.com/track/2M9ro2krNb7nr7HSprkEgo",

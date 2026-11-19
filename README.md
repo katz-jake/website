@@ -10,7 +10,7 @@ This project is a customizable Next.js site. The code and content live in GitHub
 - `/podcasts` — podcast collection template, with no autoplay
 - `/people` — people collection landing page
 - `/interests` — intentionally left open for Jake to organize
-- `/contact` — email link
+- Contact — email link in the navigation
 
 The homepage text and structure live in `app/page.tsx`; book, music, podcast, and principle data live in `content/site-data.ts`. Add a book’s `coverUrl` or a song’s `artworkUrl`, `previewUrl`, and service links there. Music previews begin only when a visitor presses the play control. Shared layout and navigation live in `components/`. Global type and color settings are CSS variables near the top of `app/globals.css`.
 
@@ -26,25 +26,9 @@ Install [Node.js 20.9 or later](https://nodejs.org/), then open this folder in V
 
 The Next.js App Router uses the `app/` folder for page routes. Create another folder such as `app/writing/` with a `page.tsx` file to add a new page.
 
-## Upload this folder to GitHub
+## Deployment
 
-GitHub Desktop is the easiest path for this existing local Git folder:
-
-1. Install and open [GitHub Desktop](https://desktop.github.com/) and sign in.
-2. Select **File → Add Local Repository** and choose this `Website` folder.
-3. In the Changes view, enter `Build customizable personal website` as the summary.
-4. Select **Commit to master** (that is the current local branch in this folder).
-5. Select **Publish repository** and choose public or private.
-
-Publishing in GitHub Desktop creates the remote repository and pushes the commit. This project has no GitHub remote yet; no code has been uploaded.
-
-## Connect GitHub to Vercel
-
-1. Sign in to [Vercel](https://vercel.com/) and choose **Add New → Project**.
-2. Import the GitHub repository you just published.
-3. Let Vercel detect Next.js. Leave the build and output settings at their defaults.
-4. Select **Deploy**. Vercel will provide a URL ending in `vercel.app`.
-5. Vercel will watch the connected GitHub branch. Each push to the production branch triggers a new deployment; pushes to other branches can create previews. After deployment finishes, the live site reflects the new code.
+The source is hosted in [`katz-jake/website`](https://github.com/katz-jake/website). Vercel deploys from `master` after each push; you do not need to re-upload the folder.
 
 ## Connect `jakekatz.com`
 
@@ -59,4 +43,3 @@ Supabase is not connected yet because you chose to store and edit content in Git
 ## Notes
 
 - `static-draft/` is an earlier HTML prototype and is ignored by Git. The active app is at the repository root.
-- The repo currently has no GitHub remote. Publishing it from GitHub Desktop is the next step.
