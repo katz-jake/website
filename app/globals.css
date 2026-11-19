@@ -8,8 +8,8 @@
   --teal-deep: #234850;
   --line: #d7d7d7;
   --soft-teal: #ffffff;
-  --serif: Corbel, Arial, sans-serif;
-  --sans: Corbel, Arial, sans-serif;
+  --serif: Aptos, Arial, sans-serif;
+  --sans: Aptos, Arial, sans-serif;
   --page-width: 1110px;
   --reading-width: 740px;
 }
@@ -181,7 +181,7 @@ h1 { margin: 0; font-size: clamp(47px, 8vw, 76px); line-height: .99; letter-spac
   .catalog-list, .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Ayal-inspired cover and album-art galleries, tuned to Jake's white, black, teal, and Corbel theme. */
+/* Cover and album-art galleries. */
 .books-page > h1, .music-page > h1 { font-size: clamp(54px, 5vw, 76px); }
 .books-page .collection-section > h2 { margin-bottom: 28px; font-size: clamp(42px, 4vw, 62px); }
 .catalog-list { column-gap: 26px; row-gap: 26px; }
