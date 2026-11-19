@@ -16,8 +16,8 @@ export function SiteHeader() {
       </nav>
       <div className="header-tools">
         <div className="secondary-links" aria-label="Professional links">
-          <a href="https://drive.google.com/file/d/1oY37sEzSwJ8OjTb7TFktbJZcQE1D3K-g/view" target="_blank" rel="noreferrer">Resume <span aria-hidden="true">↗</span></a>
-          <a href="https://www.linkedin.com/in/jake-katz-905010202" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://drive.google.com/file/d/1oY37sEzSwJ8OjTb7TFktbJZcQE1D3K-g/view" target="_blank" rel="noreferrer">Resume</a>
+          <a href="https://www.linkedin.com/in/jake-katz-905010202" target="_blank" rel="noreferrer">LinkedIn</a>
           <a href="mailto:jakedavidkatz@gmail.com">Contact</a>
         </div>
       </div>
