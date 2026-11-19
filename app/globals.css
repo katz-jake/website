@@ -22,12 +22,12 @@ a:hover { color: var(--teal-deep); text-decoration-thickness: 2px; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
 button, input, select { font: inherit; }
 .topline { height: 7px; background: var(--teal); }
-.site-header { max-width: var(--page-width); min-height: 105px; margin: 0 auto; padding: 24px 36px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 16px 30px; border-bottom: 1px solid var(--line); }
-.wordmark { color: var(--ink); font: 700 16px/1.1 var(--sans); letter-spacing: -.03em; text-decoration: none; white-space: nowrap; }
+.site-header { max-width: var(--page-width); min-height: 64px; margin: 0 auto; padding: 12px 36px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px 24px; border-bottom: 1px solid var(--line); }
+.wordmark { color: var(--teal); font: 700 14px/1.4 var(--sans); text-decoration: none; white-space: nowrap; }
 .wordmark:hover { color: var(--teal); }
 .main-nav { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: 8px clamp(11px, 2vw, 24px); }
 .main-nav a, .secondary-links a { font: 500 14px/1.4 var(--sans); text-decoration: none; }
-.main-nav a { color: var(--teal); }
+.main-nav a { color: var(--teal); font-weight: 700; }
 .main-nav a:hover { color: var(--teal); }
 .header-tools { display: flex; align-items: center; gap: 17px; }
 .secondary-links { display: flex; align-items: center; gap: 14px; }
@@ -149,7 +149,7 @@ h1 { margin: 0; font-size: clamp(47px, 8vw, 76px); line-height: .99; letter-spac
   .media-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
-  .site-header { position: relative; min-height: 74px; padding: 17px 22px; grid-template-columns: auto 1fr; gap: 10px 20px; }
+  .site-header { position: relative; min-height: 0; padding: 10px 22px; grid-template-columns: auto 1fr; gap: 8px 20px; }
   .main-nav { display: flex; grid-column: auto; justify-content: flex-start; }
   .header-tools { grid-column: 1 / -1; justify-self: start; }
   .content { width: min(calc(100% - 42px), var(--reading-width)); margin-top: 48px; margin-bottom: 82px; }

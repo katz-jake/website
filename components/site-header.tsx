@@ -8,7 +8,7 @@ const links = [
 export function SiteHeader() {
   return (
     <header className="site-header">
-      <Link className="wordmark" href="/" aria-label="Jake Katz home">Jake Katz</Link>
+      <Link className="wordmark" href="/">About</Link>
       <nav id="main-navigation" className="main-nav" aria-label="Main navigation">
         {links.map(([label, href]) => (
           <Link href={href} key={href}>{label}</Link>
