@@ -6,7 +6,7 @@ export function BookBrowser({ items }: { items: Book[] }) {
       {items.map((book) => (
         <li className="catalog-row" key={`${book.title}-${book.author}`}>
           <figure className="book-card">
-            <a href={`https://www.barnesandnoble.com/s/${encodeURIComponent(`${book.title} ${book.author}`)}`} target="_blank" rel="noopener noreferrer" aria-label={`Find ${book.title} by ${book.author} at Barnes & Noble`}>
+            <a href={book.buyUrl ?? `https://www.barnesandnoble.com/search?q=${encodeURIComponent(`${book.title} ${book.author}`)}`} target="_blank" rel="noopener noreferrer" aria-label={`Find ${book.title} by ${book.author} at Barnes & Noble`}>
             {book.coverUrl ? (
               <img
                 className="book-cover"
