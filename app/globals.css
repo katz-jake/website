@@ -8,15 +8,15 @@
   --teal-deep: #234850;
   --line: #d7d7d7;
   --soft-teal: #ffffff;
-  --serif: Corbel, Arial, sans-serif;
-  --sans: Corbel, Arial, sans-serif;
+  --serif: Aptos, Arial, sans-serif;
+  --sans: Aptos, Arial, sans-serif;
   --page-width: 1110px;
   --reading-width: 740px;
 }
 
 * { box-sizing: border-box; }
 html { min-height: 100%; background: var(--paper); scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 19px/1.72 var(--serif); text-rendering: optimizeLegibility; transition: color 180ms ease, background-color 180ms ease; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--serif); text-rendering: optimizeLegibility; transition: color 180ms ease, background-color 180ms ease; }
 a { color: var(--teal); text-decoration-thickness: 1px; text-underline-offset: .18em; }
 a:hover { color: var(--teal-deep); text-decoration-thickness: 2px; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--teal); outline-offset: 4px; }
@@ -26,12 +26,12 @@ button, input, select { font: inherit; }
 .wordmark { color: var(--ink); font: 700 16px/1.1 var(--sans); letter-spacing: -.03em; text-decoration: none; white-space: nowrap; }
 .wordmark:hover { color: var(--teal); }
 .main-nav { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: 8px clamp(11px, 2vw, 24px); }
-.main-nav a, .secondary-links a, .menu-toggle { font: 500 13px/1.4 var(--sans); text-decoration: none; }
+.main-nav a, .secondary-links a { font: 500 14px/1.4 var(--sans); text-decoration: none; }
 .main-nav a { color: var(--teal); }
 .main-nav a:hover { color: var(--teal); }
 .header-tools { display: flex; align-items: center; gap: 17px; }
 .secondary-links { display: flex; align-items: center; gap: 14px; }
-.secondary-links a { color: var(--teal); font-size: 12px; }
+.secondary-links a { color: var(--teal); font-size: 14px; }
 .secondary-links a:hover { color: var(--teal); }
 .menu-toggle { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; cursor: pointer; }
 .menu-toggle { display: none; }
@@ -41,15 +41,15 @@ button, input, select { font: inherit; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; text-wrap: balance; }
 h1 { margin: 0; font-size: clamp(47px, 8vw, 76px); line-height: .99; letter-spacing: -.045em; }
 .title-period { color: var(--ink); }
-.home-content h1 { margin-bottom: 28px; }
+.home-content h1 { margin-bottom: 28px; font-size: 38px; }
 .home-content section { margin-top: 29px; }
-.home-content h2 { margin: 0 0 15px; font-size: 25px; line-height: 1.3; }
+.home-content h2 { margin: 0 0 15px; font-size: 20px; line-height: 1.3; }
 .about-list, .ideas-list { margin: 0; padding-left: 1.25em; }
 .about-list > li, .ideas-list > li { margin: 0 0 10px; padding-left: 2px; }
-.book-inline-list { margin: 7px 0 0; padding-left: 1.1em; font-size: .91em; line-height: 1.58; }
+.book-inline-list { margin: 7px 0 0; padding-left: 1.1em; font-size: 14px; line-height: 1.5; }
 .ideas-section { padding-top: 5px; }
-.ideas-list strong { font-weight: 700; }
-.ideas-list ul { margin: 5px 0 0; padding-left: 1.15em; color: var(--muted); font-size: 17px; }
+.ideas-list strong { font-size: inherit; font-weight: 700; }
+.ideas-list ul { margin: 5px 0 0; padding-left: 1.15em; color: var(--muted); font-size: 16px; }
 .ideas-list ul li { margin: 1px 0 5px; }
 .section-heading { display: flex; align-items: baseline; gap: 15px; margin: 0 0 20px; }
 .section-number, .principle-index, .book-index { color: var(--ink); font: 600 11px/1.5 var(--sans); letter-spacing: .08em; }
@@ -86,7 +86,7 @@ h1 { margin: 0; font-size: clamp(47px, 8vw, 76px); line-height: .99; letter-spac
 .gallery-page > h1 { margin: 0 0 52px; text-align: center; font-size: clamp(48px, 5vw, 70px); font-weight: 400; line-height: 1.1; letter-spacing: -.02em; }
 .books-page .collection-section { margin-top: 0; }
 .books-page .collection-section > h2 { margin: 0 0 22px; padding: 0; border: 0; font-size: clamp(32px, 3.2vw, 44px); font-weight: 400; line-height: 1.2; }
-.lede { max-width: 34em; margin: 19px 0 34px; color: var(--muted); font-size: 21px; line-height: 1.55; }
+.lede { max-width: 34em; margin: 19px 0 34px; color: var(--muted); font-size: 16px; line-height: 1.6; }
 .collection-title { margin-top: 46px; }
 .collection-tools { display: flex; justify-content: space-between; align-items: center; gap: 18px; margin: 20px 0 4px; }
 .search-field { display: flex; align-items: center; gap: 9px; width: min(100%, 390px); padding: 9px 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--paper-raised); }
@@ -149,17 +149,13 @@ h1 { margin: 0; font-size: clamp(47px, 8vw, 76px); line-height: .99; letter-spac
   .media-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 650px) {
-  body { font-size: 18px; }
-  .site-header { position: relative; min-height: 74px; padding: 17px 22px; grid-template-columns: 1fr auto; gap: 10px; }
-  .menu-toggle { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; }
-  .main-nav { display: none; grid-column: 1 / -1; width: 100%; padding: 10px 0 5px; justify-content: flex-start; border-top: 1px solid var(--line); }
-  .main-nav.is-open { display: flex; }
+  .site-header { position: relative; min-height: 74px; padding: 17px 22px; grid-template-columns: auto 1fr; gap: 10px 20px; }
+  .main-nav { display: flex; grid-column: auto; justify-content: flex-start; }
   .header-tools { grid-column: 1 / -1; justify-self: start; }
   .content { width: min(calc(100% - 42px), var(--reading-width)); margin-top: 48px; margin-bottom: 82px; }
   .home-content { margin-top: 42px; }
-  .home-deck, .lede { font-size: 19px; }
+  .home-deck, .lede { font-size: 16px; }
   .home-content section { margin-top: 25px; }
-  .book-inline-list { font-size: .9em; }
   .collection-page { margin-top: 52px; }
   .gallery-page { width: calc(100% - 36px); margin-top: 42px; }
   .gallery-page > h1 { margin-bottom: 38px; }
@@ -178,19 +174,20 @@ h1 { margin: 0; font-size: clamp(47px, 8vw, 76px); line-height: .99; letter-spac
   .media-links { white-space: normal; }
   .site-footer { padding: 17px 22px 25px; flex-direction: column; }
 }
+@media (max-width: 560px) {
+  .home-content h1 { font-size: 32px; }
+}
 @media (max-width: 440px) {
   .catalog-list, .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Ayal-inspired cover and album-art galleries, tuned to Jake's white, black, teal, and Corbel theme. */
+/* Cover and album-art galleries. */
 .books-page > h1, .music-page > h1 { font-size: clamp(54px, 5vw, 76px); }
 .books-page .collection-section > h2 { margin-bottom: 28px; font-size: clamp(42px, 4vw, 62px); }
 .catalog-list { column-gap: 26px; row-gap: 26px; }
-.catalog-title { font-size: 19px; line-height: 1.3; }
-.catalog-credit { font-size: 17px; line-height: 1.35; }
+.catalog-title, .catalog-credit { font-size: 16px; line-height: 1.6; }
 .media-grid { column-gap: 26px; row-gap: 32px; }
-.media-title { font-size: 19px; line-height: 1.32; }
-.media-credit { font-size: 17px; line-height: 1.35; }
+.media-title, .media-credit { font-size: 16px; line-height: 1.6; }
 .media-links { margin-top: 3px; }
 .media-links a { font-size: 15px; }
 
