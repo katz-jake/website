@@ -6,6 +6,7 @@ export function BookBrowser({ items }: { items: Book[] }) {
       {items.map((book) => (
         <li className="catalog-row" key={`${book.title}-${book.author}`}>
           <figure className="book-card">
+            <a href={`https://www.barnesandnoble.com/s/${encodeURIComponent(`${book.title} ${book.author}`)}`} target="_blank" rel="noopener noreferrer" aria-label={`Find ${book.title} by ${book.author} at Barnes & Noble`}>
             <img
               className="book-cover"
               src={book.coverUrl}
@@ -14,6 +15,7 @@ export function BookBrowser({ items }: { items: Book[] }) {
               decoding="async"
               sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 20vw, 14vw"
             />
+            </a>
             <figcaption className="book-caption">
               <span className="catalog-title">{book.title}</span>
               <span className="catalog-credit">{book.author}</span>
