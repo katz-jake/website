@@ -7,14 +7,21 @@ export function BookBrowser({ items }: { items: Book[] }) {
         <li className="catalog-row" key={`${book.title}-${book.author}`}>
           <figure className="book-card">
             {book.coverUrl ? (
-              <img
-                className="book-cover"
-                src={book.coverUrl}
-                alt={`Cover of ${book.title}`}
-                loading="lazy"
-                decoding="async"
-                sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 20vw, 14vw"
-              />
+              <a
+                href={`https://www.barnesandnoble.com/s/${encodeURIComponent(`${book.title} ${book.author}`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Find ${book.title} by ${book.author} at Barnes & Noble`}
+              >
+                <img
+                  className="book-cover"
+                  src={book.coverUrl}
+                  alt={`Cover of ${book.title}`}
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 440px) 50vw, (max-width: 650px) 33vw, (max-width: 980px) 20vw, 14vw"
+                />
+              </a>
             ) : (
               <div className="book-cover book-cover-placeholder" aria-hidden="true" />
             )}
