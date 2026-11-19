@@ -31,7 +31,7 @@ button, input, select { font: inherit; }
 .main-nav a:hover { color: var(--teal); }
 .header-tools { display: flex; align-items: center; gap: 17px; }
 .secondary-links { display: flex; align-items: center; gap: 14px; }
-.secondary-links a { color: var(--teal); font-size: 14px; }
+.secondary-links a { color: var(--teal); font: 400 14px/1.4 var(--sans); text-decoration: underline; }
 .secondary-links a:hover { color: var(--teal); }
 .menu-toggle { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px; cursor: pointer; }
 .menu-toggle { display: none; }
