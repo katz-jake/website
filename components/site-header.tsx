@@ -1,7 +1,4 @@
-"use client";
-
 import Link from "next/link";
-import { useState } from "react";
 
 const links = [
   ["Books", "/books"],
@@ -9,23 +6,12 @@ const links = [
 ] as const;
 
 export function SiteHeader() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
   return (
     <header className="site-header">
       <Link className="wordmark" href="/" aria-label="Jake Katz home">Jake Katz</Link>
-      <button
-        className="menu-toggle"
-        type="button"
-        aria-expanded={menuOpen}
-        aria-controls="main-navigation"
-        onClick={() => setMenuOpen(!menuOpen)}
-      >
-        <span>{menuOpen ? "Close" : "Menu"}</span><span aria-hidden="true">{menuOpen ? "−" : "+"}</span>
-      </button>
-      <nav id="main-navigation" className={`main-nav${menuOpen ? " is-open" : ""}`} aria-label="Main navigation">
+      <nav id="main-navigation" className="main-nav" aria-label="Main navigation">
         {links.map(([label, href]) => (
-          <Link href={href} key={href} onClick={() => setMenuOpen(false)}>{label}</Link>
+          <Link href={href} key={href}>{label}</Link>
         ))}
       </nav>
       <div className="header-tools">
