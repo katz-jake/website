@@ -1,12 +1,15 @@
 export type Book = {
   title: string;
   author: string;
+  coverUrl?: string;
 };
 
 export type MediaItem = {
   title: string;
   creator: string;
   previewYoutubeId?: string;
+  previewUrl?: string;
+  artworkUrl?: string;
   spotifyUrl?: string;
   appleUrl?: string;
   otherUrl?: string;
