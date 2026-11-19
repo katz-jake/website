@@ -6,12 +6,11 @@ export const metadata: Metadata = { title: "Books", description: "Books Jake Kat
 
 export default function BooksPage() {
   return (
-    <main id="main" className="content collection-page">
+    <main id="main" className="content collection-page gallery-page books-page">
       <h1>Books</h1>
-      <section className="collection-section" aria-labelledby="influential-heading">
-        <h2 id="influential-heading">Influential</h2>
+      <div className="collection-section">
         <BookBrowser items={books} />
-      </section>
+      </div>
     </main>
   );
 }

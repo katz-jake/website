@@ -74,11 +74,11 @@ export function MediaList({ items, kind }: { items: MediaItem[]; kind: "songs" |
                   aria-pressed={isPlaying}
                   onClick={() => void togglePreview(item, key)}
                 >
-                  <img className="media-artwork" src={item.artworkUrl} alt="" loading="lazy" />
+                  {item.artworkUrl ? <img className="media-artwork" src={item.artworkUrl} alt="" loading="lazy" /> : <span className="media-artwork-placeholder" aria-hidden="true" />}
                   <span className="artwork-play" aria-hidden="true"><span>{isPlaying ? "Ⅱ" : "▶"}</span></span>
                 </button>
               ) : (
-                <img className="media-artwork" src={item.artworkUrl} alt={`${item.title} by ${item.creator}`} loading="lazy" />
+                item.artworkUrl ? <img className="media-artwork" src={item.artworkUrl} alt={`${item.title} by ${item.creator}`} loading="lazy" /> : <div className="media-artwork-placeholder" role="img" aria-label={`Artwork unavailable for ${item.title} by ${item.creator}`} />
               )}
             </div>
             <div className="media-title">{item.title}</div>
