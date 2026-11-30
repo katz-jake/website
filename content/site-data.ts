@@ -1,3 +1,5 @@
+import appleMusicCatalog from "./apple-music-catalog.json";
+
 export type Book = {
   title: string;
   author: string;
@@ -29,7 +31,7 @@ export const books: Book[] = [
   { title: "The Orphan Master’s Son", author: "Adam Johnson", buyUrl: "https://www.barnesandnoble.com/w/the-orphan-masters-son-adam-johnson/1100054498", coverUrl: "https://books.google.com/books/content?id=36lIc9XOB8UC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
 ];
 
-export const music: MediaItem[] = [
+const musicPicks: Pick<MediaItem, "title" | "creator">[] = [
   { title: "Sunday Candy", creator: "Nico Segal" },
   { title: "Free Fallin' (Live)", creator: "John Mayer" },
   { title: "Carry On", creator: "Sebastian Kole" },
@@ -95,6 +97,22 @@ export const music: MediaItem[] = [
   { title: "Dancing in the Moonlight", creator: "Toploader" },
   { title: "I'm Shipping Up To Boston", creator: "Dropkick Murphys" },
 ];
+
+export const music: MediaItem[] = musicPicks.map((song) => {
+  const searchTerm = encodeURIComponent(`${song.title} ${song.creator}`);
+  const catalogEntry = appleMusicCatalog.find(
+    (entry) => entry.title === song.title && entry.creator === song.creator,
+  );
+
+  return {
+    ...song,
+    previewUrl: catalogEntry?.previewUrl,
+    artworkUrl: catalogEntry?.artworkUrl,
+    appleUrl: catalogEntry?.appleUrl ?? `https://music.apple.com/us/search?term=${searchTerm}`,
+    spotifyUrl: `https://open.spotify.com/search/${searchTerm}`,
+  };
+});
+
 export const podcasts: MediaItem[] = [];
 
 export const principles = [
