@@ -31,7 +31,7 @@ export const books: Book[] = [
   { title: "The Orphan Master’s Son", author: "Adam Johnson", buyUrl: "https://www.barnesandnoble.com/w/the-orphan-masters-son-adam-johnson/1100054498", coverUrl: "https://books.google.com/books/content?id=36lIc9XOB8UC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
 ];
 
-const musicPicks: Pick<MediaItem, "title" | "creator" | "spotifyUrl" | "appleUrl">[] = [
+const musicPicks: Pick<MediaItem, "title" | "creator" | "spotifyUrl">[] = [
   { title: "Sunday Candy", creator: "Nico Segal" },
   { title: "Free Fallin' (Live)", creator: "John Mayer" },
   { title: "Carry On", creator: "Sebastian Kole" },
@@ -94,10 +94,10 @@ const musicPicks: Pick<MediaItem, "title" | "creator" | "spotifyUrl" | "appleUrl
   { title: "Dancing in the Moonlight", creator: "Toploader" },
   { title: "I'm Shipping Up To Boston", creator: "Dropkick Murphys" },
   { title: "Dog Days Are Over", creator: "Florence + The Machine" },
-  { title: "No Broke Boys", creator: "Disco Lines", spotifyUrl: "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj", appleUrl: "https://music.apple.com/us/song/no-broke-boys/1818761158" },
+  { title: "No Broke Boys", creator: "Disco Lines", spotifyUrl: "https://open.spotify.com/track/3cZajhyr8LmtPfHZ9296tj" },
   { title: "NOKIA", creator: "Drake" },
   { title: "Nothing Can Change This Love", creator: "Sam Cooke" },
-  { title: "Lado Frágil", creator: "Carín León", spotifyUrl: "https://open.spotify.com/track/4k1bSVbcm2S8f3AXNu1ikQ", appleUrl: "https://music.apple.com/us/song/lado-fr%C3%A1gil/1783127490" },
+  { title: "Lado Frágil", creator: "Carín León", spotifyUrl: "https://open.spotify.com/track/4k1bSVbcm2S8f3AXNu1ikQ" },
   { title: "Elegantly Wasted", creator: "Hermanos Gutiérrez" },
   { title: "8TEEN", creator: "Khalid" },
   { title: "Magic In The Hamptons", creator: "Social House" },
@@ -113,7 +113,7 @@ const musicPicks: Pick<MediaItem, "title" | "creator" | "spotifyUrl" | "appleUrl
   { title: "Fire and Rain", creator: "James Taylor" },
   { title: "Arkansas Diamond", creator: "Waylon Wyatt" },
   { title: "Put Your Records On", creator: "Corinne Bailey Rae" },
-  { title: "Pink Skies (Demo)", creator: "Wiley from Atlanta", spotifyUrl: "https://open.spotify.com/track/4NeHCGpTPVCudqVpJiT7O9", appleUrl: "https://music.apple.com/us/song/pink-skies-demo/1474990891" },
+  { title: "Pink Skies (Demo)", creator: "Wiley from Atlanta", spotifyUrl: "https://open.spotify.com/track/4NeHCGpTPVCudqVpJiT7O9" },
   { title: "Shout, Pts. 1 & 2", creator: "The Isley Brothers" },
   { title: "Ain't No Sunshine", creator: "Bill Withers" },
   { title: "Blessings", creator: "Chance the Rapper" },

@@ -457,9 +457,9 @@
     {
         "title":  "8TEEN",
         "creator":  "Khalid",
-        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/70/1b/0a701b1e-9901-7b75-b618-81193927c397/mzaf_11730354452109690254.plus.aac.p.m4a",
-        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b0/04/44/b004442c-8031-9be7-d4f3-50ce05147f91/196589262998.jpg/600x600bb.jpg",
-        "appleUrl":  "https://music.apple.com/us/album/8teen/1634911449?i=1634912018\u0026uo=4"
+        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/10/e6/de10e656-9474-0e58-07a9-5d8aa59fcfb8/mzaf_12489295503073792079.plus.aac.p.m4a",
+        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f8/45/5a/f8455a71-8307-aa9a-9c95-3d22efe0804f/886446326146.jpg/600x600bb.jpg",
+        "appleUrl":  "https://music.apple.com/us/album/8teen/1200868601?i=1200868882\u0026uo=4"
     },
     {
         "title":  "Magic In The Hamptons",
@@ -555,9 +555,9 @@
     {
         "title":  "Shout, Pts. 1 \u0026 2",
         "creator":  "The Isley Brothers",
-        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/fb/17/97fb177d-a258-7c61-5265-8b75a24fce91/mzaf_3319611948052335145.plus.aac.p.m4a",
-        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/8a/4c/ea8a4cf7-65a4-1a76-df7c-69d232f8f1ab/dj.vnxiespv.jpg/600x600bb.jpg",
-        "appleUrl":  "https://music.apple.com/us/album/shout-pts-1-2/426328145?i=426328149\u0026uo=4"
+        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/fe/c9/a9fec962-93b4-b1ff-4d9f-f8fd45336e0a/mzaf_9352431484600484443.plus.aac.p.m4a",
+        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/ec/a3/1ceca303-ba2c-9a6e-9e47-42d8d656c9ff/886445446760.jpg/600x600bb.jpg",
+        "appleUrl":  "https://music.apple.com/us/album/shout-pts-1-2/1030461597?i=1030462242\u0026uo=4"
     },
     {
         "title":  "Ain\u0027t No Sunshine",
@@ -607,5 +607,26 @@
         "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/6c/da/d26cdaf0-717c-0594-f480-24605c387207/mzaf_551397947847215069.plus.aac.p.m4a",
         "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/26/a0/60/26a06032-334a-9151-a633-28b72c0f97a1/886447184905.jpg/600x600bb.jpg",
         "appleUrl":  "https://music.apple.com/us/album/one-day/1435620721?i=1435620825\u0026uo=4"
+    },
+    {
+        "title":  "No Broke Boys",
+        "creator":  "Disco Lines",
+        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/55/dd/9c55dd92-e692-959e-ea72-61e95eb07183/mzaf_17462108540922116545.plus.aac.p.m4a",
+        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/c9/d3/7ac9d3d9-519a-3e67-ff4b-77de2458e0b9/075679605375.jpg/600x600bb.jpg",
+        "appleUrl":  "https://music.apple.com/us/song/no-broke-boys/1818761158"
+    },
+    {
+        "title":  "Lado Frágil",
+        "creator":  "Carín León",
+        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/01/81/15018190-0b26-b28a-79e3-efde9b573b82/mzaf_8387450005851522129.plus.aac.p.m4a",
+        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/e6/11/c9e6117e-5db5-e5db-29df-6ca26ef4870e/00198704274855_Cover.jpg/600x600bb.jpg",
+        "appleUrl":  "https://music.apple.com/us/song/lado-fr%C3%A1gil/1783127490"
+    },
+    {
+        "title":  "Pink Skies (Demo)",
+        "creator":  "Wiley from Atlanta",
+        "previewUrl":  "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/7b/23/2c7b2307-f9a2-5588-e25d-c0608eb2ca4d/mzaf_14355525952689076778.plus.aac.p.m4a",
+        "artworkUrl":  "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/ad/4f/01ad4f8a-066f-e1b1-b607-8e2ec1340e50/193436046213_cover.jpg/600x600bb.jpg",
+        "appleUrl":  "https://music.apple.com/us/song/pink-skies-demo/1474990891"
     }
 ]
