@@ -31,7 +31,7 @@ export const books: Book[] = [
   { title: "The Orphan Master’s Son", author: "Adam Johnson", buyUrl: "https://www.barnesandnoble.com/w/the-orphan-masters-son-adam-johnson/1100054498", coverUrl: "https://books.google.com/books/content?id=36lIc9XOB8UC&printsec=frontcover&img=1&zoom=1&source=gbs_api" },
 ];
 
-const musicPicks: Pick<MediaItem, "title" | "creator" | "spotifyUrl">[] = [
+const musicPicks: Pick<MediaItem, "title" | "creator" | "spotifyUrl" | "appleUrl">[] = [
   { title: "Sunday Candy", creator: "Nico Segal" },
   { title: "Free Fallin' (Live)", creator: "John Mayer" },
   { title: "Carry On", creator: "Sebastian Kole" },
